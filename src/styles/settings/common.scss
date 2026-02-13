@@ -270,7 +270,7 @@ br {
 }
 
 .bg {
-  overflow: hidden;
+  //overflow: hidden;
   background: url(../img/bg-mob.png) no-repeat center / cover;
 
   @include rm(640) {
