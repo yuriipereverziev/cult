@@ -1,0 +1,221 @@
+.team {
+  &__title {
+    @include rm(768) {
+      margin-bottom: 45px;
+    }
+
+    @include rm(1024) {
+      margin-bottom: 55px;
+    }
+
+    @include rm(1220) {
+      margin-bottom: 64px;
+    }
+  }
+}
+
+.team-list {
+  max-width: 370px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+
+  @include rm(480) {
+    max-width: none;
+  }
+
+  @include rm(1024) {
+    justify-content: space-between;
+    row-gap: 25px;
+  }
+
+  @include rm(1220) {
+    row-gap: 30px;
+  }
+
+  &__wrapper {
+    text-align: center;
+    background: rgba(30, 30, 30, 1);
+    padding: 20px;
+    max-width: 280px;
+    width: 100%;
+    margin: 0 auto;
+
+    @include rm(768){
+      max-width: 100%;
+      margin: 0;
+    }
+  }
+
+
+  &__title {
+    font-size: 18px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  &__contact {
+    font-weight: 400;
+    font-family: "e-ukraine", Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  &__item {
+    width: 100%;
+
+    @include rm(480) {
+      width: calc((100% / 2) - 8px);
+    }
+
+    @include rm(768) {
+      width: calc((100% / 2) - 12px);
+    }
+
+    @include rm(1024) {
+      width: calc((100% / 4) - 12px);
+    }
+
+
+
+    &:nth-child(1) {
+      & .team-list__contact,
+      & .team-list__title {
+        color: #ffa800;
+      }
+
+      & .team-list__wrapper {
+        box-shadow: 3px 3px 0 0 #ffa800;
+
+        @include rm(768) {
+          box-shadow: 4px 4px 0 0 #ffa800;
+        }
+        @include rm(1024) {
+          box-shadow: 5px 5px 0 0 #ffa800;
+        }
+      }
+    }
+
+
+    &:nth-child(2) {
+      & .team-list__contact,
+      & .team-list__title {
+        color: #FF57C6;
+      }
+
+      & .team-list__wrapper {
+        box-shadow: 3px 3px 0 0 #FF57C6;
+
+        @include rm(768){
+          box-shadow: 4px 4px 0 0 #FF57C6;
+        }
+        @include rm(1024){
+          box-shadow: 5px 5px 0 0 #FF57C6;
+        }
+      }
+    }
+    &:nth-child(3) {
+      & .team-list__contact,
+      & .team-list__title {
+        color: #9F72FF;
+      }
+
+      & .team-list__wrapper {
+        box-shadow: 3px 3px 0 0 #9F72FF;
+
+        @include rm(768){
+          box-shadow: 4px 4px 0 0 #9F72FF;
+        }
+        @include rm(1024){
+          box-shadow: 5px 5px 0 0 #9F72FF;
+        }
+      }
+    }
+
+    &:nth-child(4) {
+      & .team-list__contact,
+      & .team-list__title {
+        color: #01A2FF;
+      }
+
+      & .team-list__wrapper {
+        box-shadow: 3px 3px 0 0 #01A2FF;
+
+        @include rm(768){
+          box-shadow: 4px 4px 0 0 #01A2FF;
+        }
+        @include rm(1024){
+          box-shadow: 5px 5px 0 0 #01A2FF;
+        }
+      }
+    }
+  }
+
+  &__img {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+
+    //border-radius: 50%;
+    //max-width: 200px;
+
+    margin: 0 auto 20px;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #2C00BD, #FF57C6);
+
+    //background: $main-color;
+
+
+
+    @include rm(480) {
+      width: 165px;
+      height: 165px;
+    }
+    @include rm(1220) {
+      width: 255px;
+      height: 235px;
+    }
+
+    & img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.01);
+    }
+  }
+
+
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  &__name {
+    text-align: left;
+    //color: $burgundy;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 18px;
+    line-height: 1;
+    font-family: bebas, sans-serif;
+
+  }
+
+  &__pos {
+    text-align: left;
+    //color: $main-color;
+    line-height: 1.2;
+    font-size: 14px;
+  }
+}

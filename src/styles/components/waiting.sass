@@ -1,0 +1,192 @@
+.waiting 
+    position: relative
+    background-color: #260057
+    overflow: hidden
+
+    &__container
+
+        +rm(768)
+            width: 58%
+
+        +rm(1024)
+            width: 50%
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 102px
+            padding-bottom: 112px
+
+    &__title
+
+        +rm(768)
+            text-align: left
+
+    &__list
+
+        +rm(768)
+            margin-bottom: 44px
+
+        +rm(1024)
+            margin-bottom: 50px
+
+        +rm(1220)
+            margin-bottom: 54px
+
+        +rm(1290)
+            width: 85%
+
+    &__item
+        padding-bottom: 25px
+        margin-bottom: 20px
+        position: relative
+
+        &:last-of-type
+            margin-bottom: 0
+
+        &::before
+            position: absolute
+            content: ""
+            width: 100%
+            height: 1px
+            background: linear-gradient(90deg, #FFB700 0%, rgba(153, 110, 0, 0.00) 100%)
+            bottom: 0
+
+    &__header
+        font-family: $headers-font
+        text-transform: uppercase
+        color: #FFB700
+        font-size: 18px
+        margin-bottom: 10px
+        display: block
+
+        +rm(1024)
+            font-size: 20px
+
+    &__img
+        position: relative
+        z-index: 1
+        margin: 0 auto
+        width: 290px
+
+        +rm(480)
+            width: 320px
+
+        +rm(768)
+            position: absolute
+            right: 0
+            top: 50%
+            transform: translateY(-50%)
+
+        +rm(1024)
+            width: 450px
+
+        +rm(1220)
+            width: 640px
+
+        +rm(1290)
+            width: 760px
+
+        +rm(1440)
+            width: 820px
+            right: calc(50% - 719px)
+
+    &__text 
+        line-height: 1.75
+
+    &__btn
+        position: relative
+        z-index: 1
+
+        +rm(768)
+            margin: 0
+
+    &__circle-bg
+        z-index: 0
+
+        +rm(640)
+            max-width: none
+            max-height: none
+            width: 300px
+            height: 120px
+            filter: blur(40px)
+            right: 20%
+
+        +rm(768)
+            bottom: auto
+            top: 33%
+            right: 0
+            width: 300px
+            height: 120px
+            filter: blur(40px)
+
+        +rm(1024)
+            top: 31%
+            right: -5%
+
+        +rm(1290)
+            top: 21%
+            right: 2%
+
+        +rm(1440)
+            width: 669px
+            height: 295px
+            filter: blur(50px)
+            right: calc(50% - 670px)
+
+    &__circle-bg--pink
+        background: #9F72FF
+        top: auto
+        bottom: 0
+        z-index: 0
+
+        +rm(640)
+            bottom: 7%
+
+        +rm(768)
+            bottom: auto
+            top: 46%
+            right: 3%
+
+        +rm(1024)
+            top: 50%
+            right: -4%
+            mix-blend-mode: exclusion
+
+        +rm(1290)
+            top: 50%
+            right: 5%
+
+    &__circle-bg--purple
+        top: auto
+        bottom: 10%
+        right: auto
+        left: 0
+        z-index: 0
+        mix-blend-mode: exclusion
+
+        +rm(480)
+            bottom: 5%
+
+        +rm(640)
+            bottom: 10%
+            left: 10%
+
+        +rm(768)
+            top: auto
+            bottom: 46%
+            left: auto
+            right: 5%
+
+        +rm(1024)
+            top: 40%
+            bottom: auto
+            right: 0
+
+        +rm(1290)
+            top: 29%
+            right: 10%
+
+        +rm(1440)
+            right: calc(50% - 630px)
+            top: 32%

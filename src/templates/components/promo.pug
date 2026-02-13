@@ -1,0 +1,23 @@
+section.promo.bg#promo
+    .container.block.promo__wrapper
+        include header
+        .promo__container 
+            .promo__inner
+                .promo__date-wrapper 
+                    a(href="#location").promo__date 
+                        img(src="img/calendar.svg", class="promo__icon" alt="") 
+                        span 15 травня 2026
+                    a(href="#location").promo__date 
+                        img(src="img/local.svg", class="promo__icon" alt="") 
+                        span Mayachok Event Hall 
+                        span Київ
+                h1.promo__title.text-upper ЇБАШ АРБІТРАЖ: 
+                    span.text-bg AFFHUB AFFILIATE CULT
+                p.promo__footnote You’re already inside
+                .promo-hero__block.promo-hero__block--mob
+                    +picture('promo_img', format = 'png', className = 'promo-hero__img', breakpoint = 480)
+                a(href="#tickets", class="btn promo__btn") buy a ticket
+            .promo-hero__block.promo-hero__block--desctop
+                +picture('promo_img', format = 'png', className = 'promo-hero__img', breakpoint = null)
+    .circle__bg.promo__circle-bg
+    .circle__bg.circle__bg--pink.promo__circle-bg--pink 

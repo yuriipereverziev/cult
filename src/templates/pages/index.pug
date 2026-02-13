@@ -1,0 +1,36 @@
+extends ../settings/layout
+
+prepend html
+  - const lang = "ua";
+
+prepend head
+  - const pageTitle = 'AFFHUB Cult'
+  - const themeColor = "#ffffff";
+
+append head
+
+include ../settings/mixins
+
+append content
+  .loader
+    img(src="img/icon-affhub.svg", alt="").loader__img
+
+  include ../components/promo
+  include ../components/community
+  include ../components/waiting
+  include ../components/for-whom
+  include ../components/timeline
+  include ../components/mastermind
+  include ../components/about
+  include ../components/tickets
+  include ../components/expozone
+  include ../components/location
+  include ../components/partners
+  include ../components/secret
+  include ../components/charity
+  include ../components/galary
+  include ../components/stand
+  include ../components/team
+  include ../components/footer
+
+  .overlay

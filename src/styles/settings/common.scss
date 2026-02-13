@@ -1,0 +1,318 @@
+body {
+  font-family: $main-font;
+  line-height: 1;
+  color: #fff;
+  background: #121212;
+
+  @include rm(1024) {
+    font-size: 18px;
+  }
+}
+
+button,
+a,
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: $headers-font;
+}
+
+html{
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+svg {
+  overflow: hidden;
+}
+
+button {
+  display: block;
+  padding: 0;
+}
+
+.container {
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+
+  @include rm(480) {
+    width: 480px;
+  }
+
+  @include rm(640) {
+    width: 640px;
+  }
+
+  @include rm(768) {
+    width: 768px;
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  @include rm(1024) {
+    width: 1024px;
+  }
+
+  @include rm(1220) {
+    width: 1220px;
+  }
+
+  @include rm(1290) {
+    width: 1290px;
+  }
+}
+
+.title {
+  font-size: 20px;
+  text-align: center;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 26px;
+
+  @include rm(480) {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+
+  @include rm(640) {
+    font-size: 26px;
+    margin-bottom: 38px;
+  }
+
+  @include rm(768) {
+    font-size: 28px;
+    margin-bottom: 44px;
+  }
+
+  @include rm(1024) {
+    font-size: 30px;
+    margin-bottom: 50px;
+  }
+
+  @include rm(1220) {
+    font-size: 40px;
+    margin-bottom: 54px;
+  }
+}
+
+.text-nowrap {
+  white-space: nowrap;
+}
+
+br {
+  line-height: 1;
+  font-size: 0;
+}
+
+.text-upper {
+  text-transform: uppercase;
+}
+
+.btn {
+  max-width: 330px;
+  width: 100%;
+  background-color: $color-black;
+  background-image: url(../img/arrow-pink.svg);
+  background-position: 95% 50%;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  display: block;
+  margin: 0 auto;
+  text-transform: uppercase;
+  color: $color-light;
+  padding: 20px;
+  transition: .2s;
+  transform: translateY(0);
+  cursor: pointer;
+  @include border($color: $color-shadow);
+  @include text-size(16, 18, 1);
+  @include box-shadow($blur: 25px);
+
+  @include rm(1024) {
+    @include box-shadow();
+  }
+
+  &:hover {
+    @include box-shadow($blur: 10px);
+    background-position: 97% 50%;
+    text-indent: 10px;
+  }
+}
+
+.secondary__btn {
+  background-color: $color-accent;
+  background-image: url(../img/arrow-black.svg);
+  border: none;
+  box-shadow: none;
+  background-size: 20px;
+  color: $color-black;
+  font-size: 14px;
+  padding: 17px;
+
+  @include rm(1024) {
+    font-size: 13px;
+    box-shadow: none;
+  }
+
+  &:hover {
+    box-shadow: none;
+  }
+}
+
+.circle__bg {
+  background: #1500FF;
+  max-width: 300px;
+  max-height: 300px;
+  border-radius: 50%;
+  position: absolute;
+  right: 0;
+  top: 70%;
+  width: 70vw;
+  height: 50vw;
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: -2;
+
+  @include rm(480) {
+    filter: blur(50px);
+  }
+
+  @include rm(640) {
+    filter: blur(90px);
+    max-width: 350px;
+    max-height: 350px;
+  }
+
+  @include rm(768) {
+    filter: blur(130px);
+    top: 60%;
+    max-width: 400px;
+    max-height: 400px;
+  }
+
+  @include rm(1024) {
+    filter: blur(50px);
+    width: 500px;
+    height: 220px;
+    max-width: none;
+    max-height: none;
+  }
+
+  @include rm(1220) {
+    filter: blur(70px);
+    width: 600px;
+    height: 280px;
+  }
+
+  @include rm(1440) {
+    filter: blur(90px);
+    width: 776px;
+    height: 307px;
+    right: calc(50% - 620px);
+  }
+}
+
+.circle__bg--pink {
+  background: #FF00E5;
+}
+
+.circle__bg--purple {
+  background: #E500FF;
+}
+
+.text-bg {
+  @include text-gradient()
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #121212;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+
+  &__img {
+    animation: rotate360 2s linear infinite;
+  }
+}
+
+.loader.hidden {
+  opacity: 0;
+}
+
+@keyframes rotate360 {
+  0% {
+    transform: rotate(0) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.5);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.bg {
+  overflow: hidden;
+  background: url(../img/bg-mob.png) no-repeat center / cover;
+
+  @include rm(640) {
+    background-image: url(../img/bg.png);
+  }
+}
+
+.fix-button {
+  padding: 10px;
+  position: fixed;
+  bottom: 25px;
+  right: 10px;
+  background: #ffa800;
+
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: .3s;
+  z-index: 19;
+
+  @include rm(768){
+    padding: 20px;
+    width: 70px;
+    height: 70px;
+  }
+
+  &:hover {
+    transition: .3s;
+    background: #ffffff;
+  }
+
+  &:hover svg {
+    fill: #ffa800;
+    transition: .3s;
+    transform: scale(1.2);
+  }
+}
+
+.fix-button svg {
+  width: 30px;
+  height: 30px;
+}

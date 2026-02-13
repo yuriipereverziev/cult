@@ -1,0 +1,143 @@
+.location
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 100px
+            padding-bottom: 100px
+
+    &__top
+        margin-bottom: 26px
+        text-align: center
+
+        +rm(480)
+            margin-bottom: 32px
+
+        +rm(640)
+            margin-bottom: 38px
+
+        +rm(768)
+            margin-bottom: 44px
+
+        +rm(1024)
+            margin-bottom: 50px
+
+        +rm(1220)
+            margin-bottom: 100px
+
+    &__title
+        margin-bottom: 15px
+
+        +rm(480)
+            margin-bottom: 20px
+
+        +rm(640)
+            margin-bottom: 25px
+
+        +rm(768)
+            margin-bottom: 30px
+
+        +rm(1024)
+            margin-bottom: 35px
+
+        +rm(1220)
+            margin-bottom: 40px
+
+    &__subtitle
+        font-size: 18px
+        line-height: 1.1
+        +text-gradient()
+        background-clip: text
+        font-size: 22px
+
+        +rm(480)
+            font-size: 28px
+
+        +rm(640)
+            font-size: 32px
+
+        +rm(768)
+            font-size: 36px
+
+        +rm(1024)
+            font-size: 40px
+
+        +rm(1220)
+            font-size: 48px
+        
+        span 
+            display: block
+            background: linear-gradient(90deg, #FF02EC, #1963E7)
+            -webkit-background-clip: text
+            -webkit-text-fill-color: transparent
+
+    &__galary
+        margin-bottom: 30px
+
+        +rm(480)
+            margin-bottom: 32px
+
+        +rm(640)
+            margin-bottom: 38px
+            +flex($justify: center, $align: flex-start, $gap: 20px)
+            
+        +rm(768)
+            margin-bottom: 44px
+            gap: 25px
+
+        +rm(1024)
+            margin-bottom: 50px
+            gap: 30px
+
+        +rm(1220)
+            margin-bottom: 100px
+            gap: 32px
+
+    &__img
+        width: 260px
+        margin: 0 auto 25px
+        +box-shadow($x: 0, $y: 10px, $blur: 25px, $spread: 0, $color: rgba(200, 200, 79, 0.6))
+        border-radius: 50%
+
+        +rm(640)
+            margin: 0
+
+        +rm(1024)
+            width: 300px
+            +box-shadow($x: 0, $y: 15px, $blur: 35px, $spread: 0, $color: rgba(200, 200, 79, 0.6))
+
+        +rm(1220)
+            width: 393px
+
+    &__img--middle
+        +box-shadow($x: 0, $y: 10px, $blur: 25px, $spread: 0, $color: rgba(255, 87, 199, 0.6))
+
+        +rm(1024)
+            +box-shadow($x: 0, $y: 15px, $blur: 35px, $spread: 0, $color: rgba(255, 87, 199, 0.6))
+
+    &__img--last
+        margin-bottom: 0
+        +box-shadow($x: 0, $y: 10px, $blur: 25px, $spread: 0, $color: rgba(79, 162, 200, 0.6))
+
+        +rm(1024)
+            +box-shadow($x: 0, $y: 15px, $blur: 35px, $spread: 0, $color: rgba(79, 162, 200, 0.6))
+
+    &__iframe
+        display: block
+        width: 100%
+        height: 312px
+
+        +rm(640)
+            height: 230px
+
+        +rm(1220)
+            height: 265px
+
+        +rm(1440)
+            height: 450px
+    
+    &__map
+        position: relative
+        overflow: hidden
+        background: rgba(255, 255, 255, .1)
+        border: 1px solid rgba(255, 255, 255, .1)

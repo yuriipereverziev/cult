@@ -1,0 +1,103 @@
+.for-whom
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 110px
+            padding-bottom: 118px
+
+    &__title
+
+        +rm(1024)
+            margin-bottom: 45px
+
+        +rm(1220)
+            margin-bottom: 45px
+
+    &__list
+        +flex($align: stretch, $gap: 20px, $wrap: wrap)
+        text-align: center
+        margin-bottom: 30px
+
+        +rm(768)
+            margin-bottom: 40px
+            gap: 25px
+
+        +rm(1024)
+            margin-bottom: 60px
+            gap: 30px
+
+        +rm(1220)
+            margin-bottom: 144px
+
+    &__item
+        background: #1E1E1E
+        box-shadow: 3px 3px 0 0 $color-shadow
+        padding: 15px 10px
+        width: calc( 50% - 10px )
+
+        +rm(640)
+            +flex()
+            width: 287px
+            padding: 25px 15px
+
+        +rm(768)
+            box-shadow: 4px 4px 0 0 $color-shadow
+            padding: 30px 20px
+
+        +rm(1024)
+            box-shadow: 5px 5px 0 0 $color-shadow
+            padding: 35px 20px
+
+        +rm(1220)
+            padding: 37px 14px
+            width: 270px
+
+        +rm(1290)
+            padding: 37px 20px
+            width: 287px
+
+    &__list--vertical
+
+        +rm(1220)
+            margin-bottom: 82px
+
+        .for-whom__item
+            box-shadow: 3px 3px 0 0 $color-accent
+
+            +rm(768)
+                box-shadow: 4px 4px 0 0 $color-accent
+
+            +rm(1024)
+                box-shadow: 5px 5px 0 0 $color-accent
+
+    &__icon
+        width: 25px
+        margin: 0 auto 10px
+
+        +rm(640)
+            margin: 0
+            width: 30px
+
+    &__text
+        line-height: 1.2
+        font-size: 14px
+
+        +rm(480)
+            font-size: 15px
+
+        +rm(640)
+            text-align: left
+            font-size: 16px
+            margin-top: -9px
+
+        +rm(768)
+            font-size: 17px
+
+        +rm(1024)
+            font-size: 18px
+
+    &__btn
+
+        +rm(1024)
+            margin: 0 auto

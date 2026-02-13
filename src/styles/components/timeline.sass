@@ -1,0 +1,98 @@
+.timeline
+    background: url(../img/bg-mob.png) no-repeat center / cover, linear-gradient(180deg, #18123A 0%, #620D6F 100%)
+
+    +rm(640)
+        background: url(../img/bg.png) no-repeat center / cover, linear-gradient(180deg, #18123A 0%, #620D6F 100%)
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 90px
+            padding-bottom: 106px
+    
+    &__title
+
+        +rm(640)
+            margin-bottom: 35px
+
+        +rm(768)
+            margin-bottom: 40px
+
+        +rm(1024)
+            margin-bottom: 40px
+
+        +rm(1220)
+            margin-bottom: 40px
+    
+    &__list
+        text-align: center
+        margin-bottom: 26px
+
+        +rm(480)
+            text-align: left
+            margin-bottom: 32px
+
+        +rm(640)
+            margin-bottom: 35px
+
+        +rm(768)
+            margin-bottom: 40px
+            font-size: 17px
+
+        +rm(1024)
+            width: 816px
+            margin: 0 auto 40px
+            font-size: 18px
+            
+    &__item
+        margin-bottom: 15px
+        background: #121212
+
+        +rm(480)
+            +flex($justify: flex-start, $align: stretch, $gap: 0)
+            min-height: 50px
+            margin-bottom: 1px
+
+        +rm(768)
+            min-height: 60px
+
+        +rm(1024)
+            min-height: 70px
+
+        &:nth-child(even)
+            background: #261838
+
+        &:last-of-type
+            margin-bottom: 0
+
+    &__time
+        font-family: $headers-font
+        display: block
+        background: $color-shadow
+        padding: 15px
+        color: #121212
+        font-weight: 700
+
+        +rm(480)
+            padding: 0
+            width: 150px
+            flex-shrink: 0
+            text-align: center
+            align-content: center
+
+        +rm(768)
+            width: 181px
+
+    &__info
+        padding: 10px 15px 20px
+        line-height: 1.3
+
+        +rm(480)
+            padding: 10px 15px 20px
+            align-content: center
+
+        +rm(768)
+            padding-left: 29px
+
+        +rm(1024)
+            line-height: 1.1

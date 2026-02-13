@@ -1,0 +1,74 @@
+.contact
+
+    +rm(768)
+        position: relative
+
+    &__wrapper
+        text-align: center
+
+    &__title
+        margin-bottom: 26px
+        +text-size(22, 40)
+
+        +rm(480)
+            margin-bottom: 32px
+
+        +rm(640)
+            margin-bottom: 38px
+
+        +rm(768)
+            margin-bottom: 44px
+
+        +rm(1024)
+            margin-bottom: 48px
+
+        +rm(1220)
+            margin-bottom: 56px
+
+    &__main-link 
+        display: block
+        width: 177px
+        margin: 0 auto 20px
+
+        +rm(640)
+            margin-bottom: 24px
+
+        +rm(1024)
+            margin-bottom: 30px
+
+    &__subtitle
+        margin-bottom: 15px
+        font-size: 18px
+
+        +rm(480)
+            font-size: 20px
+
+        +rm(640)
+            margin-bottom: 20px
+
+        +rm(768)
+            font-size: 22px
+
+        +rm(1024)
+            margin-bottom: 24px
+            font-size: 24px
+
+    &__link
+        color: #fff
+        position: relative
+
+        &::before
+            position: absolute
+            content: ""
+            width: 0
+            height: 2px
+            background: #fff
+            left: 0
+            bottom: -2px
+            transition: .3s width
+
+        &:hover
+
+            &::before
+                width: 100%
+            

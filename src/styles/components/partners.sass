@@ -1,0 +1,245 @@
+.partners
+  position: relative
+  background-size: auto
+  background-position: center top
+
+  +rm(640)
+    background-size: contain
+    background-position: center -2%
+
+  +rm(1024)
+    background-position: center -4%
+
+  +rm(1440)
+    background-position: center -5%
+
+  &__wrapper
+    padding-top: 100px
+    padding-bottom: 100px
+
+  &__title
+
+    +rm(1220)
+      margin-bottom: 60px
+    
+  &__general
+    margin-bottom: 30px
+    +flex($align: inherit, $gap: 20px, $wrap: wrap)
+
+    +rm(480)
+      margin-bottom: 40px
+
+    +rm(640)
+      margin-bottom: 50px
+      
+    +rm(768)
+      margin-bottom: 60px
+      gap: 24px
+
+    +rm(1024)
+      margin-bottom: 80px
+      gap: 30px
+
+    +rm(1220)
+      margin-bottom: 110px
+      gap: 30px
+
+    & img
+      max-height: 28px
+
+      +rm(480)
+        max-height: 37px
+
+      +rm(640)
+        max-height: 31px
+
+      +rm(768)
+        max-height: 37px
+
+      +rm(1024)
+        max-height: 57px
+
+      +rm(1220)
+        max-height: 81px
+
+  &__item,
+  &__media-item
+    background: #1E1E1E
+    cursor: pointer
+    +box-shadow($x: 3px, $y: 3px, $blur: 0, $color: $color-accent)
+    width: 46%
+    transition: .2s ease-in-out
+
+    &:hover
+      box-shadow: 0 0
+      transform: translate(3px, 3px)
+
+      +rm(768)
+        transform: translate(4px, 4px)
+
+      +rm(1024)
+        transform: translate(5px, 5px)
+
+    +rm(640)
+      width: 31%
+      align-content: center
+
+    +rm(768)
+      +box-shadow($x: 4px, $y: 4px, $blur: 0, $color: $color-accent)
+
+    +rm(1024)
+      +box-shadow($x: 5px, $y: 5px, $blur: 0, $color: $color-accent)
+
+    +rm(1290)
+      width: 393px
+
+  &__general-link
+    +flex($gap: 0)
+    padding: 20px
+
+    +rm(768)
+      padding: 25px
+
+    +rm(1024)
+      padding: 30px
+
+    +rm(1220)
+      padding: 45px
+  
+  &__media
+    +flex($align: inherit, $gap: 20px, $wrap: wrap)
+
+    +rm(768)
+      gap: 24px
+
+    +rm(1024)
+      gap: 30px
+
+    & img
+      max-height: 20px
+
+      +rm(480)
+        max-height: 26px
+
+      +rm(640)
+        max-height: 23px
+
+      +rm(768)
+        max-height: 28px
+
+      +rm(1024)
+        max-height: 40px
+
+      +rm(1220)
+        max-height: 60px
+
+      +rm(1290)
+        max-height: 74px
+
+  &__media-item
+
+    +rm(640)
+      width: 31%
+
+    +rm(1024)
+      width: 22.5%
+
+    +rm(1220)
+      width: 263px
+
+    +rm(1290)
+      width: 287px
+
+  &__media-link
+    +flex($gap: 0)
+    padding: 15px
+
+    +rm(480)
+      padding: 20px
+
+    +rm(768)
+      padding: 25px
+
+    +rm(1024)
+      padding: 23px
+
+  &__circle-bg
+    transform: rotate(-16.574deg)
+    mix-blend-mode: color-dodge
+    top: 30%
+    right: auto 
+    left: 0
+
+    +rm(640)
+      max-width: none
+      max-height: none
+      width: 400px
+      height: 180px
+      filter: blur(40px)
+      
+    +rm(768)
+      max-width: none
+      max-height: none
+      filter: blur(40px)
+      top: 20%
+
+    +rm(1024)
+      top: 22%
+
+    +rm(1220)
+      top: 26%
+      width: 654px
+      height: 289px
+      filter: blur(60px)
+
+    +rm(1440)
+      top: 26%
+      width: 654px
+      height: 289px
+      filter: blur(60px)
+      right: auto
+      left: calc(50% - 730px)
+
+  &__circle-bg--pink
+    background: #D900FF
+    left: auto
+    right: 7%
+    top: 2%
+
+    +rm(768)
+      right: 7%
+      top: 2%
+
+    +rm(1024)
+      top: 3%
+
+    +rm(1220)
+      top: 3%
+
+    +rm(1440)
+      top: 3%
+      left: auto
+      right: calc(50% - 660px)
+
+  &__circle-bg--purple
+    background: #E30B97
+    left: 0
+    top: 14%
+
+    +rm(640)
+      top: 10%
+
+    +rm(768)
+      top: 5%
+      left: 0
+
+    +rm(1024)
+      top: 3%
+
+    +rm(1220)
+      top: 3%
+
+    +rm(1440)
+      top: 3%
+      right: auto
+      left: calc(50% - 730px)

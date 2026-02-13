@@ -1,0 +1,57 @@
+//- section.community.about-community
+//-     .container.block.community__wrapper
+//-         header.header 
+//-             .header__inner
+//-                 a(href="index.html" class="header__logo-link") 
+//-                     img.header__logo(src="img/logo.svg", alt="")
+//-                 ul.header__list 
+//-                     li.header__item
+//-                         a(href="index.html#expozone" class="header__link")!= t.header.expoZone
+//-                     li.header__item
+//-                         a(href="index.html#speakers" class="header__link")!= t.header.speakers
+//-                     li.header__item
+//-                         a(href="partners-page.html" class="header__link")!= t.header.partners
+//-                     li.header__item
+//-                         span(class="header__link--active")!= t.header.conference
+//-                 a(href="index.html#tickets").btn.secondary__btn.header__btn.nav__btn!= t.promo.buyTicket
+//-                 .burger.js-show-menu
+//-                     span.burger__line
+//-                     span.burger__line
+//-         .header__nav.nav.js-menu
+//-             .nav__inner
+//-                 a(href="index.html" class="header__logo-link")
+//-                     img.header__logo(src="img/logo.svg", alt="")
+//-                 .nav__burger.js-close-menu 
+//-                     span.nav-burger__line
+//-                     span.nav-burger__line
+//-             ul.nav__list
+//-                 li.nav__item
+//-                     a.nav__link(href="index.html#expozone")!= t.aboutCommunity.expoZone
+//-                 li.nav__item
+//-                     a.nav__link(href="index.html#speakers")!= t.aboutCommunity.speakers
+//-                 li.nav__item
+//-                     a.nav__link(href="partners-page.html")!= t.aboutCommunity.partners
+//-                 li.nav__item
+//-                     span.nav__link--active!= t.aboutCommunity.conference
+//-             a(href="index.html#tickets").btn.secondary__btn.header__btn!= t.promo.buyTicket
+//-         .breadcrumps
+//-             span.breadcrumps__text.breadcrumps__text-active!= t.aboutCommunity.breadCrumbBase + ' / '
+//-             span.breadcrumps__text!= t.aboutCommunity.about
+//-         h2.community__title.title!= t.community.title
+//-         .community__inner
+//-             .community__item.community__item--left
+//-                 p.community__text!= t.community.text1
+//-                 p.community__text!= t.community.text2
+//-             .community__item.community__item--right
+//-                 p.community__text!= t.community.text3
+//-                 .community__info
+//-                     .community__info-item 
+//-                         span.community__info-top 2000
+//-                         span.community__info-bottom!= t.aboutCommunity.attendees
+//-                     .community__info-item
+//-                         span.community__info-top 3600+
+//-                         span.community__info-bottom!= t.community.sqm
+//-                     .community__info-item
+//-                         span.community__info-top 16
+//-                         span.community__info-bottom!= t.community.verticals
+//-         a(href="index.html#tickets", class="btn community__btn")!= t.promo.buyTicket

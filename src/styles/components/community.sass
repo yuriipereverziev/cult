@@ -1,0 +1,202 @@
+.community
+    position: relative
+
+    +rm(1024)
+        overflow: hidden
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 100px
+            padding-bottom: 116px
+
+    &__container
+
+        +rm(1024)
+            width: 49%
+            margin: 0
+
+        +rm(1220)
+            width: 51%
+
+        +rm(1290)
+            width: 48%
+
+    &__title
+        margin-bottom: 20px
+
+        +rm(480)
+            margin-bottom: 22px
+
+        +rm(640)
+            margin-bottom: 28px
+
+        +rm(768)
+            margin-bottom: 34px
+
+        +rm(1024)
+            text-align: left
+            width: 80%
+            margin-bottom: 44px
+
+        +rm(1220)
+            margin-bottom: 44px
+            width: 90%
+
+        span
+            display: block
+
+    &__text
+        margin-bottom: 20px
+        line-height: 1.75
+
+        +rm(640)
+            margin-bottom: 25px
+
+        &:last-of-type
+            margin-bottom: 30px
+
+            +rm(480)
+                margin-bottom: 35px
+
+            +rm(640)
+                margin-bottom: 40px
+
+            +rm(768)
+                margin-bottom: 44px
+
+            +rm(1024)
+                margin-bottom: 54px
+
+            +rm(1220)
+                margin-bottom: 83px
+
+    &__footnote
+        font-family: $headers-font
+        text-transform: uppercase
+        color: #FFB700
+        margin-bottom: 26px
+
+        +rm(480)
+            margin-bottom: 30px
+
+        +rm(640)
+            margin-bottom: 38px
+
+        +rm(768)
+            margin-bottom: 44px
+
+        +rm(1024)
+            margin-bottom: 54px
+
+    &__img
+        width: 290px
+        margin: 0 auto
+        animation: pulse 3s infinite
+
+        +rm(1024)
+            position: absolute
+            bottom: 0
+            right: 40px
+            width: 470px
+
+        +rm(1220)
+            width: 514px
+
+        +rm(1440)
+            right: calc(50% - 610px)
+
+    &__circle-bg
+        top: 40%
+        right: auto
+        left: 50%
+        transform: translateX(-50%)
+
+        +rm(640)
+            top: 35%
+
+        +rm(768)
+            max-width: none
+            max-height: none
+            width: 300px
+            height: 140px
+            top: 32%
+            filter: blur(60px)
+
+        +rm(1024)
+            filter: blur(50px)
+            left: auto
+            transform: none
+            right: 10%
+
+        +rm(1220)
+            width: 547px
+            height: 241px
+            filter: blur(50px)
+            right: 5%
+
+        +rm(1440)
+            width: 547px
+            height: 241px
+            filter: blur(50px)
+            right: calc(50% - 570px)
+
+    &__circle-bg--pink
+        top: 70%
+        right: 34%
+        mix-blend-mode: color-dodge
+
+        +rm(640)
+            top: 65%
+
+        +rm(768)
+            max-width: none
+            max-height: none
+            width: 300px
+            height: 140px
+            top: 70%
+            filter: blur(60px)
+            right: 44%
+
+        +rm(1024)
+            right: 10%
+
+        +rm(1220)
+            width: 547px
+            height: 241px
+            right: 5%
+            filter: blur(50px)
+
+        +rm(1440)
+            width: 547px
+            height: 241px
+            filter: blur(50px)
+            right: calc(50% - 570px)
+
+    &__circle-bg--purple 
+        top: 57%
+
+        +rm(640)
+            top: 52%
+
+        +rm(768)
+            max-width: none
+            max-height: none
+            width: 300px
+            height: 140px
+            top: 50%
+            filter: blur(60px)
+            right: 15%
+
+        +rm(1024)
+            right: 0
+
+        +rm(1220)
+            width: 547px
+            height: 241px
+            filter: blur(50px)
+
+        +rm(1440)
+            width: 547px
+            height: 241px
+            filter: blur(50px)

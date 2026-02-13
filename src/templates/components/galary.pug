@@ -1,0 +1,32 @@
+section.galary
+  .container.block.galary__wrapper
+    h2.galary__title.title our previous events
+    .galary__slider.swiper
+      .galary__wrapper.swiper-wrapper
+        each i in [...Array(112).keys()]
+          .galary__slide.swiper-slide
+            +picture(`galary_${i + 1}`, format='jpg', className='galary__img zoom-img')
+      .galary__btns
+        .swiper-pagination
+        button.galary__arrow.speakers__arrow.speakers__arrow--prev.swiper-button-prev
+          //svg(width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg")
+          //  path(d="M0 6L10 11.7734V0.226562L0 6Z" fill="white")
+        button.galary__arrow.speakers__arrow.speakers__arrow--next.swiper-button-next
+          //svg(width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg")
+          //  path(d="M0 6L10 11.7734V0.226562L0 6Z" fill="white")
+
+.modal#galleryModal
+  .modal__overlay
+    .modal__content
+      .modal__close(aria-label='close')
+      .modal-slider.swiper
+        .swiper-wrapper
+
+      .galary__btns
+        button.galary__arrow.speakers__arrow.speakers__arrow--prev.swiper-button-prev
+          //svg(width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg")
+          //  path(d="M0 6L10 11.7734V0.226562L0 6Z" fill="white")
+        button.galary__arrow.speakers__arrow.speakers__arrow--next.swiper-button-next
+          //svg(width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg")
+          //  path(d="M0 6L10 11.7734V0.226562L0 6Z" fill="white")
+      .swiper-pagination

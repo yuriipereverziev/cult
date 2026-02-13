@@ -1,0 +1,12 @@
+section.location#location
+    .container.block.location__wrapper
+        .location__top 
+            h2.location__title.title Локацiя
+            h3.location__subtitle.text-upper MAYACHOK EVENT&nbsp;HALL
+        .location__galary
+            +picture('location_img', format = 'png', className = 'location__img', breakpoint = 1220)
+            +picture('location_img2', format = 'png', className = 'location__img location__img--middle', breakpoint = 1220)
+            +picture('location_img3', format = 'png', className = 'location__img location__img--last', breakpoint = 1220)
+
+        .location__map
+            iframe.location__iframe(src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1562.0483056101853!2d30.59375833889355!3d50.339272165320445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4c7af30037271%3A0x7ce5c7b60ee8db75!2sMayachok%20Event%20Hall!5e0!3m2!1suk!2sua!4v1770807357119!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade")

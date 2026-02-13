@@ -1,0 +1,130 @@
+.charity
+
+  +rm(768)
+    position: relative
+
+  &__title
+    margin-bottom: 24px
+
+    +rm(480)
+      margin-bottom: 28px
+
+    +rm(640)
+      margin-bottom: 32px
+
+    +rm(768)
+      margin-bottom: 36px
+
+    +rm(1024)
+      margin-bottom: 42px
+
+    +rm(1220)
+      margin-bottom: 48px
+
+.lots
+  display: flex
+  flex-direction: column
+  gap: 20px
+  align-items: center
+  justify-content: center
+  max-width: 370px
+  width: 100%
+  margin: 0 auto
+
+  +rm(640)
+    flex-direction: row
+    max-width: none
+    +flex($wrap: wrap)
+
+  +rm(768)
+    flex-wrap: nowrap
+
+  +rm(1024)
+    gap: 24px
+
+  &__items
+    text-align: center
+    background: #1E1E1E
+    cursor: pointer
+    box-shadow: 3px 3px 0 0 #ffa800
+    width: 100%
+    transition: .2s ease-in-out
+    min-height: 230px
+    align-content: center
+
+    &:hover
+      box-shadow: 0 0
+      transform: translate(3px, 3px)
+
+      +rm(768)
+        transform: translate(4px, 4px)
+
+      +rm(1024)
+        transform: translate(5px, 5px)
+
+    +rm(640)
+      width: 45%
+
+
+    +rm(768)
+      box-shadow: 4px 4px 0 0 #ffa800
+
+    +rm(1024)
+      box-shadow: 5px 5px 0 0 #ffa800
+
+    +rm(1290)
+      width: 500px
+
+
+  &__title
+    font-size: 18px
+    opacity: 0.5
+
+
+.lots__items
+  perspective: 1000px
+  // нужна перспектива для 3D
+
+  &.flipped
+    .flip
+      transform: rotateY(180deg)
+    // переворачиваем карточку
+
+
+    .flip__front
+      opacity: 0
+      // фронт скрыт
+      z-index: 1
+
+
+    .flip__back
+      opacity: 1
+      // бэк видим
+      z-index: 2
+
+
+.flip
+  transform-style: preserve-3d
+  transition: transform 0.6s ease-in-out
+  cursor: pointer
+
+  &__front, &__back
+    backface-visibility: hidden
+    position: absolute
+    width: 100%
+    height: 100%
+    top: 0
+    left: 0
+
+
+  &__back
+    transform: rotateY(180deg)
+    // бэк перевернут изначально
+    opacity: 0
+
+
+  &__front
+    transform: rotateY(0deg)
+    z-index: 2
+
+

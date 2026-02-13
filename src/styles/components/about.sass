@@ -1,0 +1,123 @@
+.about
+    position: relative
+
+    +rm(1024)
+        overflow: hidden
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 109px
+            padding-bottom: 76px
+
+    &__container
+
+        +rm(1024)
+            width: 39%
+
+        +rm(1220)
+            width: 38%
+
+    &__text
+
+        &:last-of-type
+
+            +rm(1220)
+                margin-bottom: 55px
+
+    &__img
+
+        +rm(1220)
+            width: 552px
+
+    &__circle-bg
+        top: 50%
+        transform: rotate(-16deg)
+        mix-blend-mode: color-dodge
+        right: auto
+        left: 10%
+        background: #d800ff
+
+        +rm(480)
+            top: 40%
+
+        +rm(640)
+            max-width: none
+            max-height: none
+            width: 400px
+            height: 180px
+            filter: blur(40px)
+            left: 20%
+            top: 64%
+
+        +rm(768)
+            max-width: none
+            max-height: none
+            filter: blur(40px)
+            left: 20%
+            top: 64%
+
+        +rm(1024)
+            left: 40%
+
+        +rm(1220)
+            width: 721px
+            height: 320px
+            top: 52%
+            filter: blur(50px)
+
+        +rm(1440)
+            filter: blur(50px)
+
+    &__circle-bg--pink 
+        top: 60%
+        right: auto
+        left: 0
+        background: #ff00a0
+
+        +rm(480)
+            top: 49%
+
+        +rm(640)
+            left: 0
+            top: 64%
+
+        +rm(768)
+            left: 0
+            top: 64%
+
+        +rm(1024)
+            left: 0
+
+        +rm(1220)
+            width: 560px
+            height: 192px
+            top: 84%
+
+        +rm(1440)
+            left: calc(50% - 780px)
+
+    &__circle-bg--purple
+        top: 40%
+        left: auto
+        right: 10%
+        background: #9F72FF
+
+        +rm(480)
+            top: 30%
+
+        +rm(640)
+            left: auto
+            top: 44%
+
+        +rm(768)
+            left: auto
+            top: 44%
+
+        +rm(1024)
+            left: auto
+            top: 20%
+            right: 5%
+
+        +rm(1220)
+            top: 20%

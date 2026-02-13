@@ -1,0 +1,156 @@
+.mastermind 
+
+    &__wrapper
+
+        +rm(1220)
+            padding-top: 145px
+            padding-bottom: 97px
+
+    &__header
+        color: $color-accent
+
+        +rm(1220)
+            margin-bottom: 62px
+
+    &__list
+        margin-bottom: 30px
+
+        +rm(480)
+            margin-bottom: 36px
+            +flex($align: flex-start, $gap: 20px, $wrap: wrap)
+
+        +rm(640)
+            margin-bottom: 42px
+            justify-content: space-around
+
+        +rm(768)
+            margin-bottom: 48px
+            justify-content: center
+
+        +rm(1024)
+            margin-bottom: 60px
+            margin-left: auto
+            margin-right: auto
+
+        +rm(1220)
+            margin-bottom: 78px
+            gap: 0
+
+    &__item
+        border-radius: 50%
+        width: 220px
+        height: 220px
+        margin: 0 auto
+        text-align: center
+        background: rgba(30, 30, 30, 0.80)
+        border: 1px solid #fff
+        overflow: hidden
+        cursor: pointer
+
+        &:hover 
+            .mastermind__front,
+            .mastermind__back 
+                transform: translateY(-100%)
+
+        +rm(480)
+            width: 210px
+            height: 210px
+            margin: 0
+
+        +rm(640)
+            width: 220px
+            height: 220px
+
+        +rm(1024)
+            width: 248px
+            height: 248px
+
+        +rm(1220)
+            width: 234px
+            height: 234px
+
+        +rm(1290)
+            width: 248px
+            height: 248px
+
+        &:nth-child(even) 
+
+            +rm(1220)
+                margin-top: 84px
+            
+
+        &:not(:last-of-type)
+            margin-bottom: 15px
+
+            +rm(480)
+                margin-bottom: 0
+
+    &__front,
+    &__back
+        +flex($direction: column, $gap: 20px, $wrap: nowrap)
+        height: 100%
+        transition: .3s
+
+    &__title
+        text-transform: uppercase
+        color: $color-shadow
+        font-size: 20px
+
+        +rm(640)
+            font-size: 22px
+
+        +rm(1024)
+            font-size: 24px
+
+    &__time
+        color: $color-light
+        font-size: 18px
+
+    &__text
+        line-height: 1.1
+        width: 60%
+
+        +rm(1024)
+            font-size: 16px
+            width: 50%
+
+    &__cards
+        +flex($align: flex-start, $gap: 15px, $wrap: wrap)
+
+        +rm(768)
+            gap: 20px
+
+        +rm(1290)
+            gap: 24px
+
+    &__cards-item
+        width: calc( 50% - 10px )
+        max-width: 186px
+        padding: 15px 20px 20px
+        text-align: center
+        background: #1E1E1E
+        +box-shadow($x: 3px, $y: 3px, $blur: 0, $color: $color-accent)
+        font-weight: 700
+
+        +rm(768)
+            +box-shadow($x: 4px, $y: 4px, $blur: 0, $color: $color-accent)
+
+        +rm(1024)
+            +box-shadow($x: 5px, $y: 5px, $blur: 0, $color: $color-accent)
+
+        +rm(1220)
+            max-width: 178px
+
+        +rm(1290)
+            max-width: 186px
+
+        span
+            display: block
+            height: 20px
+
+            +rm(1024)
+                height: 24px
+
+        +rm(480)
+            padding-top: 22px
+            padding-bottom: 24px

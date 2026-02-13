@@ -1,0 +1,235 @@
+.promo
+    position: relative
+
+    +rm(1024)
+        overflow: hidden
+    
+    &__wrapper 
+        padding-top: 90px
+        +flex($direction: column, $justify: space-around, $gap: 100px)
+        padding-bottom: 30px
+
+        +rm(480)
+            padding-top: 100px
+
+        +rm(768)
+            padding-top: 100px
+
+        +rm(1024)
+            min-height: inherit
+            padding-top: 140px
+
+        +rm(1220)
+            padding-top: 214px
+            padding-bottom: 112px
+
+    &__container
+
+        +rm(1024)
+            +flex($justify: space-between, $gap: 30px)
+
+        +rm(1220)
+            gap: 100px
+
+    &__inner
+
+        +rm(1024)
+            width: 50%
+
+    &__date-wrapper
+        margin-bottom: 25px
+
+        +rm(640)
+            +flex($justify: flex-start, $gap: 1px)
+
+        +rm(1024)
+            margin-bottom: 30px
+
+        +rm(1220)
+            margin-bottom: 39px
+
+    &__date 
+        +flex($justify: flex-start, $gap: 6px)
+        padding: 10px
+        background: rgba(0, 0, 0, 0.40)
+        width: 290px
+        margin-left: auto
+        margin-right: auto
+        font-size: 14px
+        color: $color-light
+        font-weight: 700
+        font-family: $main-font
+        cursor: pointer
+        transition: .2s
+
+        +rm(480)
+            font-size: 16px
+            width: 320px
+
+        +rm(640)
+            width: fit-content
+            margin: 0
+
+        +rm(768)
+            padding: 10px 15px
+
+        &:hover
+            text-indent: 10px
+
+        span 
+            height: 20px
+
+            +rm(480)
+                height: 26px
+
+        &:not(:last-of-type)
+            margin-bottom: 1px
+
+            +rm(640)
+                margin-bottom: 0
+
+    &__title
+        text-align: center
+        font-size: 19px
+        text-transform: uppercase
+        margin-bottom: 25px
+        font-weight: 600
+        +text-size(19,37)
+
+        span 
+            +text-size(42,84)
+            margin-top: 10px
+            display: block
+            line-height: 1.1
+
+        +rm(1024)
+            text-align: left
+            margin-bottom: 28px
+
+    &__footnote
+        text-align: center
+        text-shadow: 0 4px 44px rgba(17, 2, 84, 0.55)
+        font-weight: 400
+        height: 26px
+        margin-bottom: 25px
+
+        +rm(1024)
+            margin-bottom: 30px
+            text-align: left
+
+        +rm(1220)
+            margin-bottom: 39px
+
+    &-hero__block
+        position: relative
+        width: 100%
+        max-width: 290px
+        margin: 0 auto
+
+        +rm(1024)
+            position: static
+
+        +rm(1220)
+            padding: 0 40px
+
+    &-hero__img
+        width: 100%
+        animation: pulse 3s infinite
+
+        +rm(1024)
+            width: 390px
+            position: absolute
+            bottom: 0
+            right: 40px
+
+        +rm(1220)
+            width: 599px
+            bottom: -170px
+
+        +rm(1440)
+            right: calc( 50% - 610px )
+
+    &-hero__block--desctop
+        display: none
+
+        +rm(1024)
+            display: block
+            margin-bottom: 0
+
+    &-hero__block--mob 
+
+        +rm(1024)
+            display: none
+    
+    &__btn 
+        margin: 0 auto
+
+        +rm(640)
+            margin-bottom: 0
+
+        +rm(1024)
+            margin: 0
+
+    &__circle-bg
+        top: 33%
+
+        +rm(640)
+            top: 25%
+
+        +rm(768)
+            top: 20%
+
+        +rm(1024)
+            top: 20%
+            right: 10%
+
+        +rm(1220)
+            top: 17%
+
+    &__circle-bg--pink
+        top: 57%
+
+        +rm(640)
+            top: 45%
+
+        +rm(768)
+            top: 45%
+
+        +rm(1024)
+            top: 64%
+            left: auto
+            right: 8%
+
+        +rm(1220)
+            top: 62%
+
+        +rm(1440)
+            top: 58%
+
+@keyframes pulse 
+  0% 
+    filter: none
+
+  5% 
+    filter: drop-shadow(0 0 2px $color-shadow) drop-shadow(0 0 5px $color-shadow)
+  
+  10% 
+    filter: drop-shadow(0 0 7px #9B63FE)
+
+  20% 
+    filter: drop-shadow(0 0 10px $color-shadow) drop-shadow(0 0 14px #9B63FE)
+
+  30% 
+    filter: drop-shadow(0 0 4px $color-shadow)
+
+  40%
+    filter: none
+
+  50% 
+    filter: drop-shadow(0 0 4px $color-shadow)
+
+  60%
+    filter: none
+  
+  100% 
+    filter: none

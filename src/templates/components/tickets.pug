@@ -1,0 +1,88 @@
+section.tickets#tickets
+  .container.block.tickets__wrapper
+    h2.tickets__title.title Квитки
+    .tickets__content
+      .tickets__inner.tickets__inner--silver
+        .tickets__container
+          p.tickets__date 01.03-15.03.2026
+          .tickets__bg
+          .tickets__header ENTRY LEVEL CULT TICKET
+
+          p.tickets__details Business part & Afterparty
+          .tickets__price
+            span.price__value(data-base="150") 150
+            | $
+
+          ul.tickets-list
+            li.tickets-list__item Mastermind
+            li.tickets-list__item Expo zone
+            li.tickets-list__item Fun/networking zones
+            li.tickets-list__item Afterparty with secret special guest
+            li.tickets-list__item Food, drinks & hookah
+
+          button.btn.tickets__btn.tickets__btn--silver(disabled data-name="pre-order")#earlybird-silver-btn ПРИДБАТИ
+
+      .tickets__inner.tickets__inner--gold
+        .tickets__container
+          p.tickets__date 16.03-19.04.2026
+          .tickets__bg
+          .tickets__header CORE LEVEL CULT TICKET
+
+          p.tickets__details Business part & Afterparty
+
+          .tickets__price
+            span.price__value(data-base="180") 180
+            | $
+
+          ul.tickets-list
+            li.tickets-list__item Mastermind
+            li.tickets-list__item Expo zone
+            li.tickets-list__item Fun/networking zones
+            li.tickets-list__item Afterparty with secret special guest
+            li.tickets-list__item Food, drinks & hookah
+
+
+          button.btn.tickets__btn.tickets__btn--gold(disabled data-name="order")#earlybird-gold-btn ПРИДБАТИ
+
+      .tickets__inner.tickets__inner--vip
+        .tickets__container
+
+          p.tickets__date 20.04-15.05.2026
+
+          .tickets__bg
+          .tickets__header FINAL LEVEL CULT TICKET
+
+          p.tickets__details Business part & Afterparty
+
+          .tickets__price
+            span.price__value(data-base="220") 220
+            | $
+
+          ul.tickets-list
+            li.tickets-list__item Mastermind
+            li.tickets-list__item Expo zone
+            li.tickets-list__item Fun/networking zones
+            li.tickets-list__item Afterparty with secret special guest
+            li.tickets-list__item Food, drinks & hookah
+
+
+
+          button.btn.tickets__btn.tickets__btn--vip(disabled data-name="last")#earlybird-vip-btn ПРИДБАТИ
+
+  .tickets-bg
+  .tickets-popup
+    .tickets-popup__content
+      .tickets-popup__header
+        .container
+          button.tickets-popup__back
+            span
+        p.tickets-popup__title Step&nbsp;<span class="tickets-popup__step">1</span> / 2
+        button.tickets-popup__close
+      .container
+        .rte-form
+
+  .error-overlay
+  .error-popup
+    h3.error-popup__title Error
+    p.error-popup__text Promo code does not exist
+    button.btn.error-popup__btn Ok
